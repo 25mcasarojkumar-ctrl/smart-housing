@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Housing Board Container</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: #f4f6f9;
+    }
+
+    header {
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        color: white;
+        padding: 50px;
+        text-align: center;
+    }
+
+    nav {
+        background: #111;
+        padding: 12px;
+        text-align: center;
+    }
+
+    nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    section {
+        padding: 40px;
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    input, button {
+        padding: 10px;
+        margin: 5px 0;
+        width: 100%;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+
+    button {
+        background: #2a5298;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #1e3c72;
+    }
+
+    .dashboard {
+        display: none;
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 20px;
+    }
+
+    footer {
+        background: #111;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+</style>
+
+<script>
+function login() {
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
+
+    if(user && pass){
+        document.getElementById("loginSection").style.display = "none";
+        document.getElementById("dashboard").style.display = "block";
+    } else {
+        alert("Please enter login details");
+    }
+}
+
+function bookUnit() {
+    let name = document.getElementById("name").value;
+    let type = document.getElementById("type").value;
+
+    if(name && type){
+        alert("Booking Successful for " + name);
+    } else {
+        alert("Fill all booking fields");
+    }
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Smart Housing Board Container</h1>
+    <p>Smart • Affordable • Sustainable Living</p>
+</header>
+
+<nav>
+    <a href="#features">Features</a>
+    <a href="#login">Login</a>
+    <a href="#booking">Booking</a>
+</nav>
+
+<section id="features">
+    <h2>Key Features</h2>
+    <div class="grid">
+        <div class="card">🏠 Modular Container Homes</div>
+        <div class="card">⚡ IoT Smart Control</div>
+        <div class="card">🌱 Eco-Friendly Design</div>
+        <div class="card">📊 Housing Board Dashboard</div>
+    </div>
+</section>
+
+<section id="login">
+    <h2>User Login</h2>
+    <div id="loginSection" class="card">
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+    </div>
+
+    <div id="dashboard" class="dashboard">
+        <h3>Welcome to Dashboard</h3>
+        <p>✔ View Available Houses</p>
+        <p>✔ Manage Allocations</p>
+        <p>✔ Monitor Smart Systems</p>
+    </div>
+</section>
+
+<section id="booking">
+    <h2>Book a Container Home</h2>
+    <div class="card">
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="text" id="type" placeholder="Container Type (1BHK/2BHK)">
+        <button onclick="bookUnit()">Book Now</button>
+    </div>
+</section>
+
+<section>
+    <h2>Future Smart Upgrades</h2>
+    <div class="grid">
+        <div class="card">🤖 AI-Based Housing Allocation</div>
+        <div class="card">📱 Mobile App Integration</div>
+        <div class="card">🔐 Smart Security System</div>
+        <div class="card">🌍 Disaster Relief Deployment</div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Smart Housing Board Container</p>
+</footer>
+
+</body>
+</html>
